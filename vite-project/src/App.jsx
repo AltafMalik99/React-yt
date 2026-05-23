@@ -1,17 +1,21 @@
+import React from 'react'
+import Card from '../componint/card'
 
-const App = () => {
+function App() {
   return (
-    
-<>    
-<div id="parent">
-      <h1 id="child">Hello</h1>
-      <h2 id="child2">hello</h2>
 
+    <div>
+      <div className='card'>
+     <h1>Hello altaf</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, modi!</p>
+    </div>
+    <Card/>
       </div>
-  <div id="chacha"></div>
-  </>
+
+      
   )
 }
 
 export default App
 
+// video 1:17
